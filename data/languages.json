@@ -1,0 +1,18 @@
+{
+  "az": { "name": "Azerbaijani", "letters": "abcçdeəfgğhxıijkqlmnoöprsştuüvyz ABCÇDEƏFGĞHXIİJKQLMNOÖPRSŞTUÜVYZ", "signs": "₼" },
+  "cs": { "name": "Czech", "letters": "aábcčdďeéěfghiíjklmnňoópqrřsštťuúůvwxyýzž AÁBCČDĎEÉĚFGHIÍJKLMNŇOÓPQRŘSŠTŤUÚŮVWXYÝZŽ", "signs": "„“" },
+  "de": { "name": "German", "letters": "aäbcdefghijklmnoöpqrsßtuüvwxyz AÄBCDEFGHIJKLMNOÖPQRSTUÜVWXYZ", "signs": "€„“" },
+  "el": { "name": "Greek", "letters": "αάβγδεέζηήθιίϊΐκλμνξοόπρσςτυύϋΰφχψωώ ΑΆΒΓΔΕΈΖΗΉΘΙΊΪΚΛΜΝΞΟΌΠΡΣΤΥΎΫΦΧΨΩΏ", "signs": "€«»" },
+  "es": { "name": "Spanish", "letters": "aábcdeéfghiíjklmnñoópqrstuúüvwxyz AÁBCDEÉFGHIÍJKLMNÑOÓPQRSTUÚÜVWXYZ", "signs": "€¿¡«»" },
+  "fr": { "name": "French", "letters": "aàâæbcçdeéèêëfghiîïjklmnoôœpqrstuùûüvwxyÿz AÀÂÆBCÇDEÉÈÊËFGHIÎÏJKLMNOÔŒPQRSTUÙÛÜVWXYŸZ", "signs": "€«»’" },
+  "hu": { "name": "Hungarian", "letters": "aábcdeéfghiíjklmnoóöőpqrstuúüűvwxyz AÁBCDEÉFGHIÍJKLMNOÓÖŐPQRSTUÚÜŰVWXYZ", "signs": "„”" },
+  "hy": { "name": "Armenian", "letters": "աբգդեզէըթժիլխծկհձղճմյնշոչպջռսվտրցւփքօֆև ԱԲԳԴԵԶԷԸԹԺԻԼԽԾԿՀՁՂՃՄՅՆՇՈՉՊՋՌՍՎՏՐՑՒՓՔՕՖ", "signs": "֏։՞՜՛" },
+  "ka": { "name": "Georgian", "letters": "აბგდევზთიკლმნოპჟრსტუფქღყშჩცძწჭხჯჰ ᲐᲑᲒᲓᲔᲕᲖᲗᲘᲙᲚᲛᲜᲝᲞᲟᲠᲡᲢᲣᲤᲥᲦᲧᲨᲩᲪᲫᲬᲭᲮᲯᲰ", "signs": "₾„“" },
+  "kk": { "name": "Kazakh", "letters": "аәбвгғдеёжзийкқлмнңоөпрстуұүфхһцчшщъыіьэюя АӘБВГҒДЕЁЖЗИЙКҚЛМНҢОӨПРСТУҰҮФХҺЦЧШЩЪЫІЬЭЮЯ", "signs": "₸«»" },
+  "pl": { "name": "Polish", "letters": "aąbcćdeęfghijklłmnńoóprsśtuwyzźż AĄBCĆDEĘFGHIJKLŁMNŃOÓPRSŚTUWYZŹŻ", "signs": "„”" },
+  "ro": { "name": "Romanian", "letters": "aăâbcdefghiîjklmnopqrsștțuvwxyz AĂÂBCDEFGHIÎJKLMNOPQRSȘTȚUVWXYZ", "signs": "„”" },
+  "ru": { "name": "Russian", "letters": "абвгдеёжзийклмнопрстуфхцчшщъыьэюя АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯ", "signs": "₽«»№" },
+  "tr": { "name": "Turkish", "letters": "abcçdefgğhıijklmnoöprsştuüvyz ABCÇDEFGĞHIİJKLMNOÖPRSŞTUÜVYZ", "signs": "₺" },
+  "uk": { "name": "Ukrainian", "letters": "абвгґдеєжзиіїйклмнопрстуфхцчшщьюя АБВГҐДЕЄЖЗИІЇЙКЛМНОПРСТУФХЦЧШЩЬЮЯ", "signs": "₴«»№’" },
+  "vi": { "name": "Vietnamese", "letters": "aàảãáạăằẳẵắặâầẩẫấậbcdđeèẻẽéẹêềểễếệghiìỉĩíịklmnoòỏõóọôồổỗốộơờởỡớợpqrstuùủũúụưừửữứựvxyỳỷỹýỵ AÀẢÃÁẠĂẰẲẴẮẶÂẦẨẪẤẬBCDĐEÈẺẼÉẸÊỀỂỄẾỆGHIÌỈĨÍỊKLMNOÒỎÕÓỌÔỒỔỖỐỘƠỜỞỠỚỢPQRSTUÙỦŨÚỤƯỪỬỮỨỰVXYỲỶỸÝỴ", "signs": "₫" }
+}

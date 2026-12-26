@@ -1,0 +1,12 @@
+@font-face { font-family: "Permanent Marker"; src: url("../fonts/permanent-marker.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; src: url("../fonts/inter-latin.woff2") format("woff2"); }
+@font-face { font-family: "Noto Sans Georgian"; src: url("../fonts/noto-sans-georgian.woff2") format("woff2"); }
+
+:root {
+  --font-title: "Permanent Marker", cursive;
+  --font-body: "Inter", "Noto Sans Georgian", sans-serif;
+}
+
+body { font-family: var(--font-body); }
+h1 { font-family: var(--font-title); }
+.button { text-transform: uppercase; }

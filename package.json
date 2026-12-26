@@ -1,0 +1,50 @@
+{
+  "name": "glyphgap",
+  "version": "0.1.0",
+  "description": "Find the letters your website's font is missing, in every language you translate to. No dependencies, made for CI.",
+  "keywords": [
+    "font",
+    "glyph",
+    "missing-glyphs",
+    "tofu",
+    "i18n",
+    "l10n",
+    "localization",
+    "webfont",
+    "woff2",
+    "unicode-range",
+    "lint",
+    "ci",
+    "georgian"
+  ],
+  "license": "MIT",
+  "author": "BRANTSY",
+  "type": "module",
+  "bin": {
+    "glyphgap": "bin/glyphgap.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    }
+  },
+  "types": "./src/index.d.ts",
+  "files": [
+    "bin",
+    "src",
+    "data"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hitmaan444/glyphgap.git"
+  },
+  "bugs": "https://github.com/hitmaan444/glyphgap/issues",
+  "homepage": "https://github.com/hitmaan444/glyphgap#readme"
+}
